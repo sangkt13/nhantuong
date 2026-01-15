@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Nhân Tướng Học AI - DTS",
+  "description": "Ứng dụng phân tích diện mạo cao cấp dựa trên tác phẩm 'Nhân Tướng Học' của Hy Trương, kết hợp trí tuệ nhân tạo để luận giải tính cách, vận mệnh và tình duyên.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
